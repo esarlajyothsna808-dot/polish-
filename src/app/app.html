@@ -1,0 +1,12 @@
+<label>employees Search</label>
+<input type="text "placeholder="Search by employee Name"  [(ngModel)]="SearchText">
+<br><br>
+<p>Filteredemployees: {{ Filteredemployees.length }}</p>
+     @for (emp of Filteredemployees; track emp.id) {
+  <p>{{ emp.Name }}</p>
+  <p>{{ emp.Designation}}</p>
+} 
+    
+   @if (Filteredemployees.length === 0) {
+  <h3>No results found.</h3>
+}
